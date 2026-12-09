@@ -1,49 +1,109 @@
 ---
 title: "curriculum vitae"
-subtitle: "the one-page version, and the full timeline"
+subtitle: "data engineer · PySpark, Delta Lake, Microsoft Fabric · machine learning"
 title-block-banner: true
 toc: false
 ---
 
-[{{< fa file-pdf title="A PDF file" >}} Download the CV (PDF)](cv_unaPagina.pdf){.btn target="_blank"}
+[{{< fa file-pdf title="A PDF file" >}} Download CV (PDF)](CV_Iaccarino_industry.pdf){.btn target="_blank"}
+[Research version (PDF)](CV_Iaccarino_research.pdf){.btn target="_blank"}
 
-The details of my data engineering work are on the [experience](experience.qmd) page; this page is the compact timeline.
+Data engineer with a statistics and data science background. I spent a year building and running a
+**Microsoft Fabric lakehouse** for a telecommunications client: config-driven **PySpark** frameworks,
+**SCD2 historization** and **Delta Lake** tuning. I am now in Paris for an M.Sc. exchange in computer vision.
 
-## {{< fa briefcase title="A briefcase" >}} Data and technology
+## {{< fa briefcase title="A briefcase" >}} Experience
 
-| Period | Role | Where |
-|--------|------|-------|
-| Oct 2025 – Sep 2026 | **Data Engineer** · [details](experience.qmd) | Target Reply, Rome |
-| Mar 2024 – 2025 | **Statistics tutor** and orientation desk support | Sapienza University of Rome |
-| Apr 2024 – May 2024 | **Junior Data Engineer intern** (150 h): SQL lineage library, Teradata → BigQuery migration support | Accenture, Naples |
+### Data Engineer, Junior Consultant · Target Reply
+
+*Rome · Oct 2025 – Sep 2026 · telecommunications data platform* · [full write-up](experience.qmd)
+
+- **Ingestion framework:** owned the ingestion layer of a Microsoft Fabric lakehouse, evolving it from per-table
+  scripts into a configuration-table-driven PySpark framework with filesystem-as-state, packaged as a Python wheel
+  and deployed through Fabric Environments.
+- **Extensible design:** variability handled through registries (date resolvers, write modes, loading strategies)
+  instead of branching code; idempotent runs and selective quarantine of invalid files.
+- **SCD2 historization:** co-developed hash-based SCD2 logic (MERGE, Change Data Feed), later consolidated into a
+  declarative table-to-table engine (JSON config, topological execution) that I extended.
+- **Performance and operations:** Delta Lake tuning (liquid clustering, OPTIMIZE with V-Order, VACUUM retention),
+  parallel processing, structured logging with alerting, Azure Key Vault, CI/CD releases.
+- **Data products:** Bronze/Silver/Gold layers consumed in Power BI; ported a Power BI dashboard to a governed
+  pipeline by reverse-engineering its DAX model and verifying column-level parity.
+- **Team and client:** requirement and review sessions with the client; technical documentation (knowledge base,
+  ADRs, runbooks, architecture diagrams).
+
+### Data Engineer Intern · Accenture
+
+*Naples · Apr 2024 – May 2024*
+
+- Built [SQLParserDataPipeline](projects/sql-parser-pipeline/index.qmd), a Python library that parses complex SQL
+  (CTEs, nested subqueries, placeholders) from JSON-defined pipelines, extracts table-level lineage and generates
+  data-flow diagrams across ETL stages.
+- Supported the migration of a Teradata data warehouse to Google BigQuery.
+
+### Statistics Tutor · Sapienza University of Rome
+
+*Rome · Mar 2024 – Mar 2025 · merit-based collaboration grant*
+
+- Weekly statistics tutoring and exam preparation for students across faculties; orientation desk at open days.
+
+### eCommerce and production · Fratelli Iaccarino SNC
+
+*Meta di Sorrento · Sep 2017 – present · family ceramics business*
+
+- Moved sales online (listings, customer care, logistics); led the expansion into 3D printing, including a
+  [Blender MCP pipeline](https://github.com/emanueleiacca/blender-mcp){target="_blank"} that turns natural-language
+  prompts into Blender operations for print-ready models.
+
+## {{< fa diagram-project title="A project diagram" >}} Selected projects
+
+- **[Reinforcement Learning for Inference-Time Steering of Diffusion Models](projects/rl-diffusion-steering/index.qmd)**
+  · Sapienza, team of four, 2025. Stable Diffusion 1.5 sampling cast as a finite-horizon MDP; a lightweight policy
+  applies norm-constrained latent corrections from intermediate U-Net activations to suppress unsafe concepts with
+  the generator frozen. Offline RL baseline as a diagnostic, then an online controller trained with PPO.
+- **[Cross-Modal Retrieval by Embedding Translation](projects/cross-modal-retrieval/index.qmd)** · Sapienza AML
+  Challenge, team of four, 2025. RoBERTa text embeddings (1024-D) mapped to DINOv2 image latents (1536-D); after
+  more than 25 literature-driven approaches, a VAE ensemble with minimal KL regularisation gave the best result
+  (**MRR 0.868**).
+- **[Bayesian Survival Analysis of Lung Cancer Patients](projects/bayesian-survival-analysis/index.qmd)** · Sapienza, 2025.
+  Exponential and Weibull AFT models with censoring fitted by MCMC in JAGS; DIC model comparison, posterior
+  predictive checks, parameter-recovery simulations, comparison with Cox and frequentist AFT models.
+- **[SQLParserDataPipeline](projects/sql-parser-pipeline/index.qmd)** · 2024. Table-level lineage from complex SQL
+  (see Accenture).
+
+All projects: [portfolio](projects.qmd) · research write-ups: [research](research.qmd)
 
 ## {{< fa graduation-cap title="A graduation cap" >}} Education
 
 | Period | Degree | Where |
 |--------|--------|-------|
-| 2024 – present | **M.Sc. in Data Science** · [courses](academic/sapienza/index.qmd) | Sapienza University of Rome |
-| 2023 | **Erasmus exchange, Computer Engineering** · [courses](academic/deusto/index.qmd) | Universidad de Deusto, Bilbao |
+| 2026 – 2027 | **Erasmus exchange**, International Master in Biometrics and Intelligent Vision (I-BVI) | Université Paris-Est Créteil, France |
+| 2024 – 2027 (expected) | **M.Sc. in Data Science**, weighted average 28.5/30 · [courses](academic/sapienza/index.qmd) | Sapienza University of Rome |
+| 2023 | **Erasmus exchange**, Computer Engineering · [courses](academic/deusto/index.qmd) | Universidad de Deusto, Bilbao |
 | 2021 – 2024 | **B.Sc. in Statistics for Business and Society**, 107/110 · [courses](academic/federico/index.qmd) | University of Naples Federico II |
-| 2015 – 2021 | **High school diploma**, Mechanical and Naval Engineering | Istituto Tecnico Nautico Nino Bixio |
 
-## {{< fa store title="A shop" >}} Family business
+## {{< fa trophy title="A trophy" >}} Awards and competitions
 
-| Period | Role | Where |
-|--------|------|-------|
-| Sep 2016 – present | **Ceramic artist & e-commerce lead**: moved sales online (listings, customer care, logistics) | Fratelli Iaccarino SNC, Meta di Sorrento |
+- **1st place and best project overall**, Stats Under the Stars 8, international hackathon (2025): anti-money-laundering
+  with transaction-graph features and a cost-sensitive XGBoost + LightGBM ensemble.
+- **3rd place**, Target Reply Data Science Training Camp, Sapienza (2025): remaining useful life of turbofan engines
+  (NASA C-MAPSS), with sliding-window trend features, ridge regression and cross-validation grouped by engine to
+  avoid leakage. It led to my hiring.
+- **1st place**, ELIS Junior Consulting final project for RDS (national radio), 2025: audio signal processing and ML
+  for listener segmentation.
+- **3rd place**, internal hackathon, Universidad de Deusto (2023): PPO agent for Snake with curriculum learning.
+- **Prize for methodological rigour**, Poster Statistico, Federico II (2023).
+- **Kaggle Playground**: top 15% in S3E23 (242/1,704) and S5E9 (365/2,583).
 
-## {{< fa people-group title="A group of people" >}} Other work
+Details on the [competitions](competitions.qmd) page.
 
-Seasonal and part-time jobs alongside my studies, where I learnt to work with the public, in teams and under pressure.
+## {{< fa code title="Code brackets" >}} Skills
 
-| Period | Role | Where |
-|--------|------|-------|
-| Aug 2025 – Sep 2025 | Tour guide on private boat tours | Mag Charter, Amalfi Coast & Capri |
-| May 2024 – Aug 2024 | Tour guide | Curreri, Amalfi Coast |
-| Aug 2021 – Jun 2022 | Drywall installer | Guarracino Pitturazioni |
-| 2017 – 2021 | Waiter at restaurants and private events | Sorrento peninsula |
-
-<p class="gray-italic">
-Competitions and certifications have their own pages:
-<a href="competitions.html">competitions</a> · <a href="certifications.html">certifications</a>.
-</p>
+| | |
+|---|---|
+| **Data engineering** | PySpark, Spark SQL, Delta Lake (MERGE, SCD2, CDF, liquid clustering, OPTIMIZE, VACUUM), medallion architecture, data quality |
+| **Cloud** | Microsoft Fabric (Lakehouse, OneLake, Pipelines, Environments, Direct Lake), Azure Key Vault, Google BigQuery, Apache Airflow |
+| **ML and AI** | PyTorch, scikit-learn, XGBoost, LightGBM, Optuna, SHAP; reinforcement learning, diffusion models, Bayesian modelling; LLM tooling (MCP, RAG) |
+| **Programming** | Python (wheel packaging, pytest), SQL / T-SQL, R; Git, Docker, CI/CD; Power BI, DAX |
+| **Languages** | Italian (native), English (C1), Spanish (B1), French (A2, in progress) |
+| **Certifications** | freeCodeCamp (Machine Learning, Data Analysis, Scientific Computing with Python); SAS Programming 1–2 and Statistics 1; Python for Data Science (Federico II) · [all certifications](certifications.qmd) |
