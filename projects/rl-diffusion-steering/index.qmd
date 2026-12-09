@@ -1,0 +1,46 @@
+---
+title: "Reinforcement Learning for Inference-Time Steering of Diffusion Models"
+description: |
+  A lightweight RL policy that steers a frozen Stable Diffusion model during sampling, suppressing unsafe content while preserving the prompt's meaning.
+date: 2025-12
+categories: [Reinforcement Learning, Diffusion Models, AI Safety, Research]
+image: steering.png
+draft: false
+---
+
+Text-to-image diffusion models can generate unsafe content (nudity, graphic violence) even behind prompt filters.
+Retraining a large model is often not an option, so this team project at Sapienza asks a narrower question:
+**can a small policy steer the sampling process at inference time, with the generator left completely frozen?**
+
+**Methods**
+
+- **Diffusion as an MDP**: one episode per generation; at each denoising step the policy observes the state
+  and adds a correction to the predicted noise of **Stable Diffusion 1.5**.
+- **State**: pooled activations from the U-Net mid-block and deep down-blocks, which carry the semantic
+  structure forming during denoising.
+- **Action space**: a low-dimensional **safety subspace** built with PCA on latent differences between unsafe
+  prompts and rewritten safe versions, plus a scalar gate for intervention strength.
+- **Constraints**: steering only in mid-to-late steps, with norm-ratio clipping of the correction (≤ 2% of the noise norm).
+- **Reward**: CLIP similarity for semantic fidelity, NSFW and violence detectors for safety, and an
+  optimal-transport penalty on drift from the unsteered trajectory.
+- **Learning**: an **offline RL** baseline on 5,000 pre-generated trajectories (I2P unsafe prompts, balanced with
+  safe ones) as a diagnostic, then an **online** controller trained with **PPO**.
+
+**Key results**
+
+- The reward separates safe and unsafe trajectories cleanly, so the learning signal is meaningful (figure below).
+- Offline RL works but shows high prompt-level variance and weak credit assignment from sparse terminal rewards.
+- Online RL, evaluated on 1,000 unseen I2P prompts, consistently reduces unsafe generations while preserving
+  CLIP similarity, with low perceptual drift (≈ 0.01–0.05).
+- **Failure modes**: latent-only steering cannot fully override explicitly unsafe prompts, and a PCA action
+  space limits expressivity. It is best seen as a last-line safety controller, not a complete alignment solution.
+
+[View project on GitHub](https://github.com/emanueleiacca/Reinforcement-Learning-for-Optimal-Steering){.btn target=_blank}
+
+<br>
+
+<img class="img-styling" src="steering.png" alt="Histogram of offline RL reward values for safe and unsafe trajectories" width="70%">
+
+::: {.gray-italic .center-text}
+Offline RL reward distribution by label: safe and unsafe trajectories are well separated
+:::

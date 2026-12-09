@@ -1,0 +1,44 @@
+---
+title: "Cross-Modal Retrieval by Embedding Translation"
+description: |
+  Translating RoBERTa text embeddings into DINOv2 image latents for caption-to-image retrieval; a VAE ensemble beat more than 25 literature-driven alternatives.
+date: 2025-11
+categories: [Representation Learning, Deep Learning, Retrieval, Research]
+image: retrieval.png
+draft: false
+---
+
+A team challenge at Sapienza: given a caption embedded with **RoBERTa** (1024-D), predict the **DINOv2-giant**
+latent (1536-D) of the image it describes, and rank the right image first. Evaluation is **mean reciprocal rank (MRR)**.
+
+**Diagnostics first**
+
+Before training anything, we measured how compatible the two spaces are: orthogonal and affine **Procrustes**
+alignment, **mutual k-NN overlap** (below 20% at k = 10) and rank correlation of neighbourhoods. The mapping turned
+out strongly anisotropic, which ruled out methods that enforce isotropy or pure rotation.
+
+**Methods explored**
+
+- Linear and geometry-preserving maps: orthogonal Procrustes, angle-preserving losses, relative representations.
+- Contrastive objectives: InfoNCE, supervised contrastive with multiple positives, SigLIP.
+- Soft-label and distributional methods (NDGL, CUSA), flow-based mappings (CrossFlow, FlowTok), cycle-consistent models.
+- **Final model**: a **VAE** with a 1536-D latent and a 3-layer MLP encoder, trained with MSE plus a very small
+  KL term (λ = 1e-5). Each image has up to five different captions, and a probabilistic model absorbs that
+  dispersion better than forcing them onto one point.
+- 5-fold cross-validation with splits by image, embedding-space mixup, AdamW with cosine annealing;
+  the five fold models are normalised and averaged at inference.
+
+**Key results**
+
+- VAE ensemble: **MRR 0.868** (best single fold 0.862), against ≈ 0.79–0.84 for the other approaches.
+- A small amount of probabilistic regularisation, respecting the target geometry, beat more elaborate alignment tricks.
+
+[View project on GitHub](https://github.com/emanueleiacca/AML-Hackaton-Model-Stitching){.btn target=_blank}
+
+<br>
+
+<img class="img-styling" src="retrieval.png" alt="Bar chart of validation MRR for each approach, VAE ensemble highest" width="70%">
+
+::: {.gray-italic .center-text}
+Validation MRR by approach, from the team report (values marked ≈ are approximate)
+:::
