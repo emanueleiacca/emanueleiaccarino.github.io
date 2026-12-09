@@ -294,3 +294,26 @@ pre code { background-color: $code-block-bg; }
   body { font-size: 17px; }
   #bio { margin: 2rem auto 1.5rem; border-radius: 16px; }
 }
+
+/* ========= Navbar: CV as a call-to-action ========= */
+.navbar .nav-link[href$="cv.html"] {
+  border: 1.5px solid $terracotta;
+  border-radius: 999px;
+  padding: 0.2rem 0.9rem !important;
+  margin: 0.4rem 0.5rem;
+  color: $terracotta !important;
+  font-weight: 600;
+}
+.navbar .nav-link[href$="cv.html"]:hover,
+.navbar .nav-link[href$="cv.html"].active {
+  background-color: $terracotta;
+  color: $cream !important;
+}
+
+/* ========= Home: shortcut cards under the bio ========= */
+#bio .grid > div {
+  background-color: rgba(255,255,255,0.45);
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+  font-size: 17px;
+}

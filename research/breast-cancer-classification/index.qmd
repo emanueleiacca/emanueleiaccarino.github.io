@@ -7,6 +7,7 @@ categories: [Deep Learning, Medical Imaging, Classification, Research]
 image: breast-cancer-classification.png
 draft: false
 aliases:
+  - "/publications/breast-cancer-classification/index.html"
   - "/publications/Breast Cancer/index.html"
 ---
 

@@ -16,10 +16,11 @@ title-block-banner: true
 image: deusto.png
 ---
 
-## 🎓 Erasmus @ Universidad de Deusto  
-*Computer Engineering — Exchange Program (2023)*
+## {{< fa graduation-cap title="A graduation cap" >}} Erasmus at Universidad de Deusto
 
-- Study plan (official): <https://www.deusto.es/en/home/study/courses/bachelors-degree/data-science-artificial-intelligence/study-plan>
+*Computer Engineering exchange · Bilbao · 2023*
+
+[Official study plan](https://www.deusto.es/en/home/study/courses/bachelors-degree/data-science-artificial-intelligence/study-plan){target="_blank"}
 
 ### Modules taken (exchange, upper-level)
 - Reinforcement Learning  
@@ -28,4 +29,4 @@ image: deusto.png
 - Advanced Databases  
 - Machine Learning
 
-> Focus: stepping from a statistics background into hands-on computer engineering—projects, systems, and RL practice—while improving communication in an international environment.
+The goal of the exchange was to step from a statistics background into hands-on computer engineering (projects, systems and reinforcement learning practice) while working in an international environment. Two of the research write-ups on this site, on [Frozen Lake](../../research/frozen-lake-rl/index.qmd) and [Unity ML-Agents](../../research/unity-ml-agents/index.qmd), come from these courses.

@@ -25,12 +25,12 @@ Source code of my **personal website and portfolio**, built with [Quarto](https:
 ├── index.qmd                   # home (about "jolla" template)
 ├── about.qmd                   # personal background and artwork
 ├── cv.qmd  + cv_unaPagina.pdf  # CV page and downloadable PDF
-├── awards-certifications.qmd
+├── competitions.qmd  certifications.qmd
 ├── academic/                   # one folder per institution, one .qmd per course
 ├── projects.qmd                # grid listing of projects/
 ├── projects/<slug>/index.qmd   # one folder per project (kebab-case slug)
-├── publications.qmd            # grid listing of publications/
-├── publications/<slug>/index.qmd
+├── research.qmd                # grid listing of research/ (old URL publications.html redirects)
+├── research/<slug>/index.qmd
 ├── images/                     # shared images
 ├── _extensions/                # Quarto extensions
 └── .github/workflows/          # build & deploy pipeline
@@ -56,7 +56,7 @@ Pull requests run the same build without deploying, so a broken render is caught
 
 ## Adding content
 
-- **New project / publication:** create `projects/<slug>/index.qmd` (or `publications/<slug>/`) with `title`, `description`, `date`, `categories`, `image` in the front matter, and put the image next to it. The listing pages pick it up automatically.
+- **New project / research write-up:** create `projects/<slug>/index.qmd` (or `research/<slug>/`) with `title`, `description`, `date`, `categories`, `image` in the front matter, and put the image next to it. The listing pages pick it up automatically.
 - **Use kebab-case folder names** (no spaces): they become the page URLs.
 - **Internal links:** link to the `.qmd` file with a relative path (e.g. `../../projects/snake-curriculum-learning/index.qmd`); Quarto rewrites it to the right URL.
 
@@ -64,3 +64,4 @@ Pull requests run the same build without deploying, so a broken render is caught
 
 - [mcanouil/awesome-quarto](https://github.com/mcanouil/awesome-quarto) for inspiration
 - UCSB MEDS — ["Creating Quarto Websites"](https://ucsb-meds.github.io/creating-quarto-websites/)
+- **New page:** add it inside one of the navbar menus (`portfolio` or `education`) in `_quarto.yml` rather than as a new top-level item, so the navbar stays short.

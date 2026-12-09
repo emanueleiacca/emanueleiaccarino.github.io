@@ -1,0 +1,28 @@
+---
+title: "certifications"
+subtitle: "verified courses that complement my degrees"
+title-block-banner: true
+---
+
+Each credential links to the issuer's verification page.
+
+## {{< fa brands python title="Python logo" >}} Python and machine learning
+
+| Certification | Issuer | Issued | |
+|---------------|--------|--------|---|
+| Machine Learning with Python | freeCodeCamp | Aug 2024 | [verify](https://www.freecodecamp.org/certification/fccdc601991-7020-4b26-a936-de1cbcbeb2d6/machine-learning-with-python-v7){target="_blank"} |
+| Python for Data Science, basic level | University of Naples Federico II | Jun 2024 | [verify](https://bestr.it/award/show/kBK7T2YmRIK19XklQezl_g){target="_blank"} |
+| Data Analysis with Python | freeCodeCamp | Jul 2023 | [verify](https://www.freecodecamp.org/certification/fccdc601991-7020-4b26-a936-de1cbcbeb2d6/data-analysis-with-python-v7){target="_blank"} |
+| Scientific Computing with Python | freeCodeCamp | Jul 2023 | [verify](https://www.freecodecamp.org/certification/fccdc601991-7020-4b26-a936-de1cbcbeb2d6/scientific-computing-with-python-v7){target="_blank"} |
+
+## {{< fa chart-line title="A line chart" >}} SAS and statistics
+
+| Certification | Issuer | Issued | |
+|---------------|--------|--------|---|
+| SAS Programming 1: Essentials | SAS (Credly) | Jun 2022 | [verify](https://www.credly.com/earner/earned/badge/5378915f-8d0b-489a-9d07-f6f252e77295){target="_blank"} |
+| SAS Programming 2: Data Manipulation Techniques | SAS (Credly) | Jun 2022 | [verify](https://www.credly.com/earner/earned/badge/b53f05ed-2cf8-45ec-a3fa-1d85d6a22b27){target="_blank"} |
+| Statistics 1: Introduction to ANOVA, Regression and Logistic Regression | SAS (Credly) | Jun 2022 | [verify](https://www.credly.com/earner/earned/badge/4726593d-94d0-4e04-a881-63c498f8ec70){target="_blank"} |
+
+## {{< fa code title="Code brackets" >}} Coding practice
+
+- [HackerRank profile](https://www.hackerrank.com/profile/emanueleiaccari1){target="_blank"}

@@ -7,6 +7,7 @@ categories: [Reinforcement Learning, DeepRL, CardGames, Research]
 image: drl-poker.png
 draft: false
 aliases:
+  - "/publications/drl-blackjack-poker/index.html"
   - "/publications/BlackJack and Poker/index.html"
 ---
 

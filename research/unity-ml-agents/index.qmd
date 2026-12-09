@@ -7,6 +7,7 @@ categories: [Reinforcement Learning, Unity, Machine Learning, Research]
 image: unity-rl.png
 draft: false
 aliases:
+  - "/publications/unity-ml-agents/index.html"
   - "/publications/Unity ML Agents/index.html"
 ---
 
