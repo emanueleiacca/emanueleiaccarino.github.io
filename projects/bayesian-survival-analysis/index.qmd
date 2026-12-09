@@ -1,0 +1,39 @@
+---
+title: "Bayesian Survival Analysis of Lung Cancer Patients"
+description: |
+  Fully Bayesian parametric survival models with censoring, fitted by MCMC in JAGS and checked with posterior predictive checks and parameter-recovery simulations.
+date: 2025-06
+categories: [Bayesian Statistics, Survival Analysis, MCMC, R]
+image: survival.png
+draft: false
+---
+
+Final project for *Statistical Methods for Data Science II* at Sapienza, on the Veterans' Administration lung
+cancer trial (`veteran` dataset from the R `survival` package): time to death with censoring, and covariates such
+as cell type, treatment, Karnofsky score, age and prior therapy.
+
+**Methods**
+
+- **Exponential and Weibull accelerated failure time (AFT) models** with right censoring, fitted by **MCMC in JAGS** (`rjags`).
+- **Model comparison** with the Deviance Information Criterion (DIC).
+- **Convergence diagnostics**: trace plots and autocorrelation across chains.
+- **Posterior predictive checks**: simulated survival curves against Kaplan–Meier estimates, overall and by cell type.
+- **Parameter-recovery simulations** to test identifiability.
+- **Frequentist comparison** with `survreg()` and the Cox proportional hazards model.
+
+**Key results**
+
+- The **Weibull AFT** model fits best (lowest DIC).
+- **Cell type** drives survival: adenocarcinoma and small-cell tumours have a markedly worse prognosis.
+- The **treatment effect is not significant**.
+- Regression coefficients are recovered well in simulation; the Weibull shape parameter is harder to identify.
+
+[View project on GitHub](https://github.com/emanueleiacca/Bayesian-Survival-Analysis-of-Veteran-Lung-Cancer-Patients){.btn target=_blank}
+
+<br>
+
+<img class="img-styling" src="survival.png" alt="Posterior distributions of median survival time by tumour cell type" width="70%">
+
+::: {.gray-italic .center-text}
+Posterior distribution of median survival by cell type (exponential AFT model)
+:::
