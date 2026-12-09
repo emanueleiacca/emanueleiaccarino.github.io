@@ -27,7 +27,7 @@ The program built a solid foundation in statistics, econometrics, time series, m
 
 ## Thesis
 **Deep Reinforcement Learning for Incomplete Information Games (Blackjack and Poker)**  
-[Read online](https://emanueleiacca.github.io/emanueleiaccarino.github.io/pubblications/BlackJack%20and%20Poker/)
+[Read online](../../publications/drl-blackjack-poker/index.qmd)
 
 ---
 

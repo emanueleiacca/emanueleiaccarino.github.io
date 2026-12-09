@@ -1,17 +1,21 @@
 project:
   type: website
-  output-dir: docs
+  output-dir: _site        # build output: not versioned, published by GitHub Actions
+  resources:
+    - cv_unaPagina.pdf
 
 website:
   title: "E. Iaccarino"
-  # reader-mode: true
-  # repo-url: https://github.com/emanueleiacca/emanueleiacca.github.io
-  # repo-actions: [edit, issue]
-  site-url: https://emanueleiacca.github.io/
-  favicon: images/logo.jpg   # <- update path if needed
+  description: "Personal website and portfolio of Emanuele Iaccarino, data scientist."
+  site-url: https://emanueleiacca.github.io/emanueleiaccarino.github.io/
+  repo-url: https://github.com/emanueleiacca/emanueleiaccarino.github.io
+  favicon: images/logo.jpg
+  image: images/pfp.jpg     # default preview image for social cards
+  open-graph: true
+  twitter-card: true
   navbar:
     title: E. Iaccarino
-    logo: images/logo.jpg # <- update or remove if you don't have a logo
+    logo: images/logo.jpg
     logo-alt: "Emanuele Iaccarino personal mark"
     right:
       - href: index.qmd
@@ -44,14 +48,17 @@ website:
 
   page-footer:
     background: light
-    left: "© 2025 Emanuele Iaccarino"
+    left: "© 2025–2026 Emanuele Iaccarino"
     right: This website is built with {{< fa heart title="a heart" >}}, [{{< fa brands github title="GitHub octocat logo" >}}](https://github.com/emanueleiacca){target=_blank}, [{{< fa brands r-project title="R Project" >}}](https://www.r-project.org/about.html){target=_blank} and [Quarto](https://quarto.org/){target=_blank}
+
+execute:
+  echo: false        # never show R source code on the published pages
 
 format:
   html:
     page-layout: full
     sidebar: false
     theme:
-      - styles.scss         
+      - styles.scss
     mainfont: Nunito
     toc: true
