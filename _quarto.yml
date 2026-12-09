@@ -17,35 +17,38 @@ website:
     title: E. Iaccarino
     logo: images/logo.jpg
     logo-alt: "Emanuele Iaccarino personal mark"
-    right:
-      - href: index.qmd
-        text: home
+    # Top level stays small on purpose: new pages go inside one of the menus.
+    left:
       - href: experience.qmd
         text: experience
-      - href: academic/index.qmd
-        text: academic
-      - href: projects.qmd
-        text: projects
-      - href: publications.qmd
-        text: publications
-      - href: awards-certifications.qmd
-        text: awards & certifications
+      - text: portfolio
+        menu:
+          - href: projects.qmd
+            text: projects
+          - href: research.qmd
+            text: research
+          - href: competitions.qmd
+            text: competitions
+      - text: education
+        menu:
+          - href: academic/index.qmd
+            text: academic path
+          - href: certifications.qmd
+            text: certifications
+    right:
       - href: cv.qmd
         text: CV
-
-      - text: get in touch!
-        menu:
-      
-          - icon: linkedin
-            text: LinkedIn
-            href: https://www.linkedin.com/in/emanuele-iaccarino-a4298b27b/
-            target: _blank
-          - icon: envelope
-            text: email
-            href: mailto:emanueleiaccarino.ei@gmail.com
+      - icon: linkedin
+        href: https://www.linkedin.com/in/emanuele-iaccarino-a4298b27b/
+        aria-label: LinkedIn
+        target: _blank
       - icon: github
         href: https://github.com/emanueleiacca
+        aria-label: GitHub
         target: _blank
+      - icon: envelope
+        href: mailto:emanueleiaccarino.ei@gmail.com
+        aria-label: Email
 
   page-footer:
     background: light

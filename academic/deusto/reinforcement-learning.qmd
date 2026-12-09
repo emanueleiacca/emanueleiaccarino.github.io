@@ -21,7 +21,7 @@ Trends such as **imitation learning, multi-agent systems, Curriculum learning an
 
 - **Frozen Lake with Tabular Algorithms**  
   Repo: [Frozen Lake RL](https://github.com/emanueleiacca/Reinforcement-Learning-Frozen-Lake-env-with-Tabular-Algorithms)  
-  Paper: [Frozen Lake study](../../publications/frozen-lake-rl/index.qmd)  
+  Paper: [Frozen Lake study](../../research/frozen-lake-rl/index.qmd)  
   [ResearchGate](https://www.researchgate.net/publication/377272613_Exploring_and_Optimizing_Reinforcement_Learning_Algorithms_in_the_Frozen_Lake_environment_in_Deterministic_and_Stochastic_env_and_hyperparameters_optimization_through_Optuna)  
 
 - **Snake with Curriculum Learning**  
@@ -30,5 +30,5 @@ Trends such as **imitation learning, multi-agent systems, Curriculum learning an
 
 - **Unity ML-Agents — Soccer & Wall Jump**  
   Repo: [SoccerGame](https://github.com/emanueleiacca/SoccerGame)  
-  Paper: [Unity ML Agents: Wall Jump & SoccerTwos](../../publications/unity-ml-agents/index.qmd)  
+  Paper: [Unity ML Agents: Wall Jump & SoccerTwos](../../research/unity-ml-agents/index.qmd)  
   [ResearchGate](https://www.researchgate.net/publication/377273320_Unity_ML_Agents_Wall_Jump_and_SoccerTwos_environment_using_Reinforcement_Learning_RL_tecnique)  

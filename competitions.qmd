@@ -1,0 +1,77 @@
+---
+title: "competitions"
+subtitle: "hackathons, data challenges and Kaggle"
+title-block-banner: true
+aliases:
+  - awards-certifications.html
+---
+
+Competitions are where I test methods against a deadline and a leaderboard. The ones below are listed with
+the problem, what we built and how it ended.
+
+| Year | Competition | Result |
+|------|-------------|--------|
+| 2025 | Stats Under the Stars 8, international hackathon | **1st place & best project overall** |
+| 2025 | Target Reply Data Science Training Camp, Sapienza | **3rd place** |
+| 2023 | Poster Statistico, University of Naples Federico II | **Prize for methodological rigour** |
+| 2023 | Internal hackathon, Universidad de Deusto | **3rd place** |
+
+## {{< fa trophy title="A trophy" >}} Hackathons and challenges
+
+### Stats Under the Stars 8: anti-money-laundering detection
+
+*International hackathon · 2025 · <span class="text-terracotta">1st place & best project overall</span>*
+
+- **Problem:** flag money-laundering activity in a transactional dataset with extreme class imbalance.
+- **Approach:** graph-based modelling of the transaction network (topological features, multi-account patterns)
+  feeding an **ensemble of XGBoost and LightGBM** trained with **cost-sensitive learning**.
+
+[Repository](https://github.com/emanueleiacca/SUS){.btn target="_blank"}
+[Behind the scenes on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7354577934914936832/){.btn target="_blank"}
+
+### Target Reply: remaining useful life of turbofan engines
+
+*Data Science Training Camp @ Sapienza, organised by Target Reply Roma · Sep 2025 · <span class="text-terracotta">3rd place</span>*
+
+- **Problem:** estimate how many cycles a turbofan engine has left before failure, from multivariate sensor series.
+- This result opened the door to the interview that brought me to
+  [Target Reply](experience.qmd).
+
+[Repository](https://github.com/emanueleiacca/Target-Reply---Rul-Estimation-of-Turbofan-Engines){.btn target="_blank"}
+
+### Universidad de Deusto internal hackathon: Snake with curriculum learning
+
+*Erasmus exchange, Bilbao · 2023 · <span class="text-terracotta">3rd place</span>*
+
+- **Problem:** train an agent to play Snake on boards too large to learn from scratch in the time available.
+- **Approach:** a custom `SnakeEnv` trained with **Stable Baselines3** and **curriculum learning**, starting on
+  small grids and scaling up to 20×20; rendering disabled to keep training to about 1.5 hours.
+- **Result:** best score of **18 apples** across 100 evaluation episodes.
+
+[Project page](projects/snake-curriculum-learning/index.qmd){.btn}
+[Repository](https://github.com/emanueleiacca/Snake-with-Curriculum-Learning){.btn target="_blank"}
+
+### Poster Statistico: air pollution in Italy
+
+*University of Naples Federico II · 2023 · <span class="text-terracotta">prize for methodological rigour</span>*
+
+- **Problem:** describe and explain atmospheric pollution across Italy using ISTAT data.
+- **Approach:** exploratory analysis and regression in **R and Python**, with visualisation in **Datawrapper**.
+- **Result:** awarded for the clarity of the methodology, the rigour of the modelling and the communication of results.
+
+[Repository](https://github.com/emanueleiacca/Poster-Statistico-2023){.btn target="_blank"}
+
+## {{< fa brands kaggle title="Kaggle logo" >}} Kaggle
+
+I use Kaggle Playground competitions to practise tabular modelling end to end. Best placements so far:
+
+| Competition | Rank | Percentile |
+|-------------|------|-----------|
+| [Binary Classification with a Software Defects Dataset](https://www.kaggle.com/competitions/playground-series-s3e23) (S3E23) · [repo](https://github.com/emanueleiacca/Playground-Series---Season-3-Episode-23){target="_blank"} | 242 / 1,704 | top 15% |
+| [Predicting the Beats-per-Minute of Songs](https://www.kaggle.com/competitions/playground-series-s5e9) (S5E9) | 365 / 2,583 | top 15% |
+
+<p class="gray-italic">
+Other Playground entries (seasons 3 and 5) are on my
+<a href="https://www.kaggle.com/manuiaccarino" target="_blank">Kaggle profile</a> and
+<a href="https://github.com/emanueleiacca?tab=repositories&q=Playground" target="_blank">GitHub</a>.
+</p>

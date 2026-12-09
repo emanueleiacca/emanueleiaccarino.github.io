@@ -7,6 +7,7 @@ categories: [Reinforcement Learning, FrozenLake, Optuna, Research]
 image: frozenlake-rl.png
 draft: false
 aliases:
+  - "/publications/frozen-lake-rl/index.html"
   - "/publications/Frozen Lake/index.html"
 ---
 

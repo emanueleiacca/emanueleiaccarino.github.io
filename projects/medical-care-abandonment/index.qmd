@@ -10,24 +10,26 @@ aliases:
   - "/projects/Prediction of Medical Care Abandonment in Italy/index.html"
 ---
 
-[{{< fa brands github >}} source code](https://github.com/emanueleiacca/Prediction-of-Medical-Care-Abandonment-in-Italy){.btn target=_blank}
-
-<br>
-
 This project investigates **medical care abandonment in Italy** using the **2019 European Health Interview Survey (EHIS)**.  
 The analysis combines **machine learning models** (multinomial logistic regression, XGBoost) with advanced techniques for **feature selection, uncertainty quantification, and interpretability**.  
 
-Key methods include:  
+**Methods**  
 - **LASSO regression** and **gain-based importance** for feature selection  
 - **Bootstrap stability analysis**  
 - **Conformal prediction** for uncertainty-aware classification  
 - **SHAP analysis** for model interpretability  
 
-Results show that **XGBoost outperforms logistic regression**, renunciation indicators (dental care, medication, mental health) are the strongest predictors, and conformal prediction provides reliable coverage. These findings highlight **regional disparities and vulnerable population groups**, offering actionable insights for policymakers.  
+**Key results**  
+- **XGBoost outperforms logistic regression**  
+- Renunciation indicators (dental care, medication, mental health) are the strongest predictors  
+- Conformal prediction provides reliable coverage  
+- The findings highlight **regional disparities and vulnerable population groups**, offering actionable insights for policymakers  
+
+[View project on GitHub](https://github.com/emanueleiacca/Prediction-of-Medical-Care-Abandonment-in-Italy){.btn target=_blank}  
 
 <br>
 
-<img class="img-styling" src="patient.jpeg" alt="Visualization of healthcare disparities in Italy with symbolic medical and demographic data icons" width="70%">
+<img class="img-styling" src="patient.png" alt="Visualization of healthcare disparities in Italy with symbolic medical and demographic data icons" width="70%">
 
 ::: {.gray-italic .center-text}
 Machine learning applied to healthcare abandonment in Italy

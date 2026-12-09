@@ -1,0 +1,24 @@
+---
+title: "research"
+subtitle: "papers and technical reports from my studies, mostly on reinforcement learning and deep learning"
+aliases:
+  - publications.html
+listing:
+  contents: research
+  feed: true
+  sort: "date desc"
+  type: grid
+  grid-item-border: true
+  grid-item-align: left
+  max-description-length: 175
+  date-format: medium
+  categories: true
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+title-block-banner: true
+---
+
+These are write-ups of work done during my degrees and my Erasmus exchange: each one states a question,
+compares methods under a controlled setup and reports what worked and what did not. They are course and
+thesis reports, shared on ResearchGate, not peer-reviewed publications.

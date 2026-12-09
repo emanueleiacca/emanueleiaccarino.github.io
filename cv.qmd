@@ -1,98 +1,49 @@
 ---
-title: "Curriculum Vitae"
-subtitle: "Full experience and downloadable version"
-page-layout: full
+title: "curriculum vitae"
+subtitle: "the one-page version, and the full timeline"
 title-block-banner: true
+toc: false
 ---
 
-## 📄 Download CV
-[Download my CV (PDF)](cv_unaPagina.pdf){target="_blank"}
+[{{< fa file-pdf title="A PDF file" >}} Download the CV (PDF)](cv_unaPagina.pdf){.btn target="_blank"}
 
----
+The details of my data engineering work are on the [experience](experience.qmd) page; this page is the compact timeline.
 
-## 💼 Professional Experience  
+## {{< fa briefcase title="A briefcase" >}} Data and technology
 
-### Tutor — Sapienza University of Rome  
-*Nov 2024 – Present*  
-Conduct weekly support sessions in statistics for B.Sc. students, helping with exam preparation.  
-Assist at the Orientation and Guidance Desk during university events and academic fairs, building communication and mentoring skills.  
+| Period | Role | Where |
+|--------|------|-------|
+| Oct 2025 – Sep 2026 | **Data Engineer** · [details](experience.qmd) | Target Reply, Rome |
+| Mar 2024 – 2025 | **Statistics tutor** and orientation desk support | Sapienza University of Rome |
+| Apr 2024 – May 2024 | **Junior Data Engineer intern** (150 h): SQL lineage library, Teradata → BigQuery migration support | Accenture, Naples |
 
----
+## {{< fa graduation-cap title="A graduation cap" >}} Education
 
-### Ceramic Artist & eCommerce Director — Fratelli Iaccarino SNC  
-*Sep 2016 – Present*  
-Co-founded and managed the family business’s online transition.  
-Grew revenue via digital sales, created product listings, and managed customer care, market research, and logistics.  
-In parallel, pursued artistic projects that were later showcased in exhibitions and media.  
+| Period | Degree | Where |
+|--------|--------|-------|
+| 2024 – present | **M.Sc. in Data Science** · [courses](academic/sapienza/index.qmd) | Sapienza University of Rome |
+| 2023 | **Erasmus exchange, Computer Engineering** · [courses](academic/deusto/index.qmd) | Universidad de Deusto, Bilbao |
+| 2021 – 2024 | **B.Sc. in Statistics for Business and Society**, 107/110 · [courses](academic/federico/index.qmd) | University of Naples Federico II |
+| 2015 – 2021 | **High school diploma**, Mechanical and Naval Engineering | Istituto Tecnico Nautico Nino Bixio |
 
----
+## {{< fa store title="A shop" >}} Family business
 
-### Tour Guide — Mag Charter, Amalfi & Capri  
-*Aug 2025 – Sep 2025*  
-Guided international visitors on private boat tours along the Amalfi Coast and Capri.  
-Built strong improvisation, multilingual communication, and storytelling skills while managing diverse client expectations.  
+| Period | Role | Where |
+|--------|------|-------|
+| Sep 2016 – present | **Ceramic artist & e-commerce lead**: moved sales online (listings, customer care, logistics) | Fratelli Iaccarino SNC, Meta di Sorrento |
 
----
+## {{< fa people-group title="A group of people" >}} Other work
 
-### Tour Guide — Curreri, Amalfi Coast  
-*May 2024 – Aug 2024*  
-Led guided tours for international visitors across the Amalfi Coast.  
-Gained experience in adapting to diverse groups, handling on-the-spot questions, and creating memorable travel experiences.  
+Seasonal and part-time jobs alongside my studies, where I learnt to work with the public, in teams and under pressure.
 
----
+| Period | Role | Where |
+|--------|------|-------|
+| Aug 2025 – Sep 2025 | Tour guide on private boat tours | Mag Charter, Amalfi Coast & Capri |
+| May 2024 – Aug 2024 | Tour guide | Curreri, Amalfi Coast |
+| Aug 2021 – Jun 2022 | Drywall installer | Guarracino Pitturazioni |
+| 2017 – 2021 | Waiter at restaurants and private events | Sorrento peninsula |
 
-### Junior Data Engineer Intern — Accenture Consulting, Naples  
-*Apr 2024 – May 2024*  
-150h internship.  
-- Analyzed JSON-based pipelines and complex SQL queries (including CTEs and subqueries).  
-- Developed a Python library for automated SQL lineage extraction and ETL visualization.  
-- Supported data migration from Teradata to Google BigQuery.  
-
----
-
-### Drywall Installer — Guarracino Pitturazioni  
-*Aug 2021 – Jun 2022*  
-Worked in a small construction team on call.  
-Installed drywall, supported masonry and painting tasks, and prepared worksites.  
-Learned adaptability, manual precision, and collaboration in physically demanding projects.  
-
----
-
-### Waitperson — Le Axidie, Vico Equense  
-*Apr 2019 – Sep 2021*  
-On-call waiter for weddings and private events.  
-Adapted quickly to formal service environments, assisting with setup and ensuring a smooth guest experience.  
-Developed flexibility and detail orientation under pressure.  
-
----
-
-### Waitperson — La Marinella, Sant’Agnello  
-*Jun 2018 – Sep 2018*  
-Served in both dining and bar settings.  
-Learned cocktail preparation, handled bar orders during peak hours, and delivered efficient customer service.  
-
----
-
-### Waitperson — Ristorante Sorrento  
-*Jun 2017 – Sep 2017*  
-Worked as a waiter in a busy local restaurant.  
-Strengthened multitasking, clear communication with kitchen staff, and teamwork skills.  
-
----
-
-## 🎓 Education  
-
-- **M.Sc. in Data Science** — Sapienza University of Rome (2024–Present)  
-  👉 [See coursework](academic/sapienza/index.qmd)  
-
-- **B.Sc. in Statistics for Business and Society** — University of Naples Federico II (2021–2024)  
-  👉 [See coursework](academic/federico/index.qmd)  
-
-- **Erasmus in Computer Engineering** — Universidad de Deusto (2023)  
-  👉 [See coursework](academic/deusto/index.qmd)  
-
-- **High School Diploma in Mechanical and Naval Engineering** — Istituto Tecnico Nautico Nino Bixio (2015–2021)  
-
----
-
-📌 *This page provides a narrative overview of my experience. For a compact version, see the downloadable CV above.*
+<p class="gray-italic">
+Competitions and certifications have their own pages:
+<a href="competitions.html">competitions</a> · <a href="certifications.html">certifications</a>.
+</p>
