@@ -36,4 +36,4 @@ Students learn how to treat data as a strategic asset, moving from data represen
   - [Notes & Deep Learning topics](https://github.com/emanueleiacca/Data-Science-From-Scratch/tree/main/FDS)  
 
 - **Final project**  
-  - [Breast Cancer Classification](https://emanueleiacca.github.io/emanueleiaccarino.github.io/pubblications/Breast%20Cancer/)  
+  - [Breast Cancer Classification](../../publications/breast-cancer-classification/index.qmd)  

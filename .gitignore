@@ -1,9 +1,21 @@
-.Rproj.user
-.Rhistory
-.Rdata
-.httr-oauth
-.DS_Store
-.quarto
-
+# --- Quarto build output & caches (the site is built by GitHub Actions) ---
+/_site/
+/docs/
 /.quarto/
+/_freeze/
+**/*_files/
 **/*.quarto_ipynb
+/site_libs/
+
+# --- R / RStudio ---
+.Rproj.user/
+.Rhistory
+.RData
+.Rdata
+.Ruserdata
+.httr-oauth
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini

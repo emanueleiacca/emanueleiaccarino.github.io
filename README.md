@@ -1,63 +1,66 @@
 # emanueleiaccarino.github.io
 
-This repository hosts the source code and content for my **personal website and portfolio**, built with [Quarto](https://quarto.org/) and deployed via GitHub Pages.  
-The site showcases my academic journey, professional experience, research, and projects.
----
+Source code of my **personal website and portfolio**, built with [Quarto](https://quarto.org/) and published on GitHub Pages through GitHub Actions.
 
-## 🚀 Features
-
-- **Portfolio Website** — Academic background, CV, projects, publications, awards, and certifications
-- **Quarto-based Structure** — Easy to extend and customize with `.qmd` documents
-- **Academic & Project Showcases** — Organized content by institution, project, and publication
-- **Responsive & Deployable** — Built for web and mobile, with automatic deployment to GitHub Pages
+🌐 **Live site:** <https://emanueleiacca.github.io/emanueleiaccarino.github.io/>
 
 ---
 
-## 📂 Repository Structure
+## Stack
 
-- **Configuration & Core**
-  - `.gitignore`, `.nojekyll`, `_quarto.yml`, `styles.scss`
-- **Website Content**
-  - `index.qmd`, `about.qmd`, `cv.qmd`, `projects.qmd`, `publications.qmd`, `awards-certifications.qmd`
-- **Assets**
-  - `images/` — profile picture, logos, figures
-  - `*_files/` — Quarto-generated supporting files
-- **Academic, Projects & Publications**
-  - `academic/` — coursework, study plans, academic journey
-  - `projects/` — writeups, code snippets, images
-  - `publications/` — research outputs, links, figures
-- **Extensions**
-  - `_extensions/quarto-ext/fontawesome/` — icons support
-- **Build Output**
-  - `_site/` and `docs/` — rendered site for deployment
+| Layer | Tool |
+|---|---|
+| Static site generator | Quarto (`project: type: website`) |
+| Computation in pages | R (knitr), only in `academic/sapienza/index.qmd` |
+| Theme | Bootstrap via Quarto, customised in `styles.scss` |
+| Icons | `quarto-ext/fontawesome` extension (`_extensions/`) |
+| CI / hosting | GitHub Actions → GitHub Pages (`.github/workflows/publish.yml`) |
 
----
+## Repository structure
 
-## 🛠️ Usage
+```
+.
+├── _quarto.yml                 # site config: navbar, footer, theme, SEO
+├── styles.scss                 # custom theme (palette, fonts, components)
+├── index.qmd                   # home (about "jolla" template)
+├── about.qmd                   # personal background and artwork
+├── cv.qmd  + cv_unaPagina.pdf  # CV page and downloadable PDF
+├── awards-certifications.qmd
+├── academic/                   # one folder per institution, one .qmd per course
+├── projects.qmd                # grid listing of projects/
+├── projects/<slug>/index.qmd   # one folder per project (kebab-case slug)
+├── publications.qmd            # grid listing of publications/
+├── publications/<slug>/index.qmd
+├── images/                     # shared images
+├── _extensions/                # Quarto extensions
+└── .github/workflows/          # build & deploy pipeline
+```
 
-- **View Online:** [https://emanueleiacca.github.io/emanueleiaccarino.github.io/](https://emanueleiacca.github.io/emanueleiaccarino.github.io/)
-- **Build Locally:**
-  1. Install [Quarto](https://quarto.org/)
-  2. Run `quarto preview` to serve the site locally
-  3. Edit `.qmd` files to update content
-- **Deploy:** Pushed changes to `main` are automatically published to GitHub Pages
+Build output (`_site/`) and Quarto caches (`.quarto/`, `*_files/`) are **not** versioned.
 
----
+## Local development
 
-## 🤝 Contributing
+Requirements: [Quarto](https://quarto.org/docs/get-started/) ≥ 1.5 and R with `rmarkdown`, `knitr`, `tibble`.
 
-Contributions, suggestions, and adaptations are welcome!  
-If you’d like to extend the site structure, fix issues, or propose new features:
-- Open an **issue**
-- Submit a **pull request**
+```bash
+quarto preview      # live-reload dev server
+quarto render       # full build into _site/
+```
 
----
+## Deployment
 
-## 🙏 Credits
+Every push to `main` triggers `.github/workflows/publish.yml`, which renders the site and deploys `_site/` to GitHub Pages.
+Pull requests run the same build without deploying, so a broken render is caught before merge.
 
-- [@mcanouil/awesome-quarto](https://github.com/mcanouil/awesome-quarto) for inspiration  
-- UCSB MEDS guide — ["Creating Quarto Websites"](https://ucsb-meds.github.io/creating-quarto-websites/) for foundational resources  
+> One-time setting: **Settings → Pages → Build and deployment → Source: _GitHub Actions_**.
 
----
+## Adding content
 
-📌 *Built with Quarto & GitHub Pages. Licensed for open contribution and adaptation.*
+- **New project / publication:** create `projects/<slug>/index.qmd` (or `publications/<slug>/`) with `title`, `description`, `date`, `categories`, `image` in the front matter, and put the image next to it. The listing pages pick it up automatically.
+- **Use kebab-case folder names** (no spaces): they become the page URLs.
+- **Internal links:** link to the `.qmd` file with a relative path (e.g. `../../projects/snake-curriculum-learning/index.qmd`); Quarto rewrites it to the right URL.
+
+## Credits
+
+- [mcanouil/awesome-quarto](https://github.com/mcanouil/awesome-quarto) for inspiration
+- UCSB MEDS — ["Creating Quarto Websites"](https://ucsb-meds.github.io/creating-quarto-websites/)
