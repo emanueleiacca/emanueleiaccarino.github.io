@@ -8,11 +8,11 @@ aliases:
 
 ## {{< fa briefcase title="A briefcase" >}} Data Engineer @ Target Reply
 
-*Rome, Italy · Oct 2025 – Present*
+*Rome, Italy · Oct 2025 – Sep 2026*
 
 My first big professional chapter. I joined Reply after a hackathon it organised at Sapienza, where our project on
 [remaining-useful-life estimation for turbofan engines](https://github.com/emanueleiacca/Target-Reply---Rul-Estimation-of-Turbofan-Engines){target="_blank"}
-placed **<span class="text-terracotta">third</span>** and opened the door to an interview. Since then I have been part of a team building a
+placed **<span class="text-terracotta">third</span>** and opened the door to an interview. For the following year I was part of a team building a
 **<span class="text-sage">cloud data platform on Microsoft Fabric</span>** for a client in the telecommunications sector.
 
 The year followed a clear arc: learn the foundations properly, build reusable tools on top of them, and then
@@ -115,7 +115,7 @@ and the technologies, not the client's business.
     - **FROM / JOIN**: the tables and their aliases;
     - **UNNEST**: the join type, the alias and the values unpacked from BigQuery-style `UNNEST(ARRAY[...])`.
 
-**Tutor & Collaboration Grant Holder — Sapienza University of Rome** · *Rome · Mar 2024 – Present*
+**Tutor & Collaboration Grant Holder — Sapienza University of Rome** · *Rome · Mar 2024 – 2025*
 
 - Weekly statistics tutoring for students across faculties, and support at the university's orientation desk.
 

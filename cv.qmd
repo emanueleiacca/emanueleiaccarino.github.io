@@ -7,14 +7,14 @@ toc: false
 
 [{{< fa file-pdf title="A PDF file" >}} Download the CV (PDF)](cv_unaPagina.pdf){.btn target="_blank"}
 
-The details of my current role are on the [experience](experience.qmd) page; this page is the compact timeline.
+The details of my data engineering work are on the [experience](experience.qmd) page; this page is the compact timeline.
 
 ## {{< fa briefcase title="A briefcase" >}} Data and technology
 
 | Period | Role | Where |
 |--------|------|-------|
-| Oct 2025 – present | **Data Engineer** · [details](experience.qmd) | Target Reply, Rome |
-| Nov 2024 – present | **Statistics tutor** and orientation desk support | Sapienza University of Rome |
+| Oct 2025 – Sep 2026 | **Data Engineer** · [details](experience.qmd) | Target Reply, Rome |
+| Mar 2024 – 2025 | **Statistics tutor** and orientation desk support | Sapienza University of Rome |
 | Apr 2024 – May 2024 | **Junior Data Engineer intern** (150 h): SQL lineage library, Teradata → BigQuery migration support | Accenture, Naples |
 
 ## {{< fa graduation-cap title="A graduation cap" >}} Education

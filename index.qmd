@@ -29,10 +29,10 @@ about:
 ---
 
 ::::: {#bio}
-Hi, I'm **<span class="text-terracotta">Emanuele Iaccarino</span>**, a **data engineer** at
-**<span class="text-sage">Target Reply</span>** in Rome and an M.Sc. student in **Data Science** at Sapienza.
+Hi, I'm **<span class="text-terracotta">Emanuele Iaccarino</span>**, a **data engineer** and M.Sc. student in
+**Data Science** at Sapienza, with a year at **<span class="text-sage">Target Reply</span>** in Rome behind me.
 
-I build **<span class="text-sage">cloud data platforms</span>**: metadata-driven ingestion frameworks, SCD2 historization
+I build **<span class="text-sage">cloud data platforms</span>**: at Reply I worked on metadata-driven ingestion frameworks, SCD2 historization
 and lakehouse pipelines on **Microsoft Fabric, Spark and Delta Lake**. My background is in **statistics**, which is
 why I care as much about whether the data is *right* as about whether the pipeline runs.
 
@@ -45,7 +45,7 @@ in the noise. Data science turned out to be the name for what I was already doin
 
 ::: {.g-col-12 .g-col-md-4}
 **{{< fa briefcase title="A briefcase" >}} [experience](experience.qmd)**  
-What I build at work, and how.
+What I built at Reply, and how.
 :::
 
 ::: {.g-col-12 .g-col-md-4}
