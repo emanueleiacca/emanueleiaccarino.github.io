@@ -1,0 +1,128 @@
+---
+title: "experience"
+subtitle: "where I build things with data, outside the classroom"
+title-block-banner: true
+aliases:
+  - about.html
+---
+
+## {{< fa briefcase title="A briefcase" >}} Data Engineer @ Target Reply
+
+*Rome, Italy · Oct 2025 – Present*
+
+My first big professional chapter. I joined Reply after a hackathon it organised at Sapienza, where our project on
+[remaining-useful-life estimation for turbofan engines](https://github.com/emanueleiacca/Target-Reply---Rul-Estimation-of-Turbofan-Engines){target="_blank"}
+placed **<span class="text-terracotta">third</span>** and opened the door to an interview. Since then I have been part of a team building a
+**<span class="text-sage">cloud data platform on Microsoft Fabric</span>** for a client in the telecommunications sector.
+
+The year followed a clear arc: learn the foundations properly, build reusable tools on top of them, and then
+run those tools in production.
+
+::: {.panel-tabset}
+
+### 1 · Foundations
+
+The first months were about studying the engine before driving it:
+
+- **Spark's execution model**: DAGs, lazy evaluation, Adaptive Query Execution, partitioning and parallelism.
+- **Lakehouse architecture and Delta Lake**: ACID transactions, time travel, schema handling.
+- **Orchestration**: Apache Airflow DAGs feeding Google BigQuery, with files moving through SFTP and cloud storage.
+- **Slowly Changing Dimensions**: the theory behind tracking how entities change over time.
+
+The first hands-on work was a metadata-driven loader for historical files. Small, but it was the ancestor of
+everything I built afterwards.
+
+### 2 · Frameworks
+
+The heart of my work: instead of writing a new notebook for every data flow, build **one engine and configure it**.
+
+- I owned the **ingestion layer**, evolving it from per-table scripts into a **config-table-driven framework**
+  in Python / PySpark. Each version solved a concrete problem, ending in a *filesystem-as-state* model where
+  the state of every file is readable from where it lives, with no fragile watermark to maintain.
+- I **packaged it as a Python wheel** installed through Fabric Environments, so a new domain means
+  "install the package and write the config" instead of copying library code around.
+- Variability lives in **registries** (date resolvers, write modes, loading strategies) rather than in
+  `if/elif` chains: a new variant is a new entry, not a new branch.
+- Files that fail validation are **quarantined selectively**; runs are **idempotent**, so re-executions are safe.
+- With the team I co-developed the **SCD2 historization** logic, later consolidated into a declarative
+  **table-to-table engine** (JSON config, topological execution, write-mode dispatcher) that I adapted and extended.
+
+### 3 · Production
+
+The frameworks were then instantiated across several production domains:
+
+- **Medallion architecture** (Bronze → Silver → Gold) with curated data products consumed downstream, Power BI included.
+- **Historization pipelines in SCD2**: hash-based change detection, MERGE, Change Data Feed,
+  close-on-absence and close-and-reopen variants.
+- **Performance and reliability on Delta Lake**: liquid clustering, OPTIMIZE with V-Order, VACUUM for retention,
+  parallel processing, structured logging with log-based alerting, secrets in Azure Key Vault.
+- **Porting a Power BI dashboard** to a governed pipeline: reverse-engineering the DAX model and tracing every
+  output column back to its origin, so parity with the original could be verified.
+- Refactoring legacy monolithic notebooks into modular code, and simplifying components that had grown more
+  complex than they needed to be.
+
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## {{< fa magnifying-glass title="A magnifying glass" >}} A debugging story I like to tell
+
+After the second load of a new historized table, the SCD2 history closed and reopened **almost every row**,
+as if the whole population had changed overnight. It had not.
+
+Working backwards from the data, I isolated the cause in **a single technical column**: a timestamp that the
+source re-stamped on every delivery and that had ended up inside the change-detection hash. Excluding it
+brought the churn back down to the real changes.
+
+The follow-up mattered more than the fix. Column lists were hard-coded in several places, which is exactly how
+that column had slipped in. I refactored the pipeline to **derive columns from the schema** (`SELECT * EXCEPT`,
+dynamic hashing, a single exclusion policy), so adding a column now touches one file instead of many.
+:::
+
+### How I work
+
+- **Documentation as a deliverable**: knowledge bases, architecture decision records, runbooks and draw.io diagrams.
+- **Clean, modular code**, open to extension without rewriting what already works.
+- **Direct contact with the client** on requirements and reviews, and day-to-day teamwork on a shared codebase,
+  with releases through DevOps / CI-CD.
+
+### Stack
+
+Microsoft Fabric (Lakehouse, OneLake, Data Pipelines, Environments, shortcuts, OneLake security, Direct Lake) ·
+Apache Spark / PySpark · Spark SQL · T-SQL · Delta Lake · Python (wheel packaging) · Apache Airflow ·
+Google BigQuery · Azure Key Vault · Power BI / DAX · Git · DevOps · pytest
+
+<p class="gray-italic">
+Client names, internal systems and figures are omitted on purpose: this page describes my role, the kind of work
+and the technologies, not the client's business.
+</p>
+
+---
+
+## {{< fa clock-rotate-left title="A clock" >}} Earlier experience
+
+**Data Engineer Intern — Accenture** · *Naples · Apr 2024 – May 2024*
+
+- Analysed JSON-based pipelines and parsed complex SQL (CTEs, subqueries, placeholders).
+- Built a Python library for **automated SQL lineage extraction**, mapping dependencies across ETL stages and
+  generating visual data flows.
+- Supported a data migration from **Teradata to Google BigQuery**.
+
+**Tutor & Collaboration Grant Holder — Sapienza University of Rome** · *Rome · Mar 2024 – Present*
+
+- Weekly statistics tutoring for students across faculties, and support at the university's orientation desk.
+
+---
+
+<div class="small-text">
+
+### {{< fa mug-hot title="A mug" >}} Before data: the family workshop
+
+I grew up in my family's ceramics business in Meta di Sorrento, where I helped move sales online (listings,
+customer care, logistics) and later its expansion into 3D printing, including a
+[Blender MCP pipeline](https://github.com/emanueleiacca/blender-mcp){target="_blank"} that turns natural-language
+prompts into Blender operations for print-ready models. Some of my own ceramic pieces ended up in exhibitions
+and on regional TV, and received an award for excellence in production from the Campania Region in 2021.
+You can see the work at
+[jg1w6f-ii.myshopify.com](https://jg1w6f-ii.myshopify.com/){target="_blank"}.
+
+</div>
