@@ -24,7 +24,7 @@ Source code of my **personal website and portfolio**, built with [Quarto](https:
 ├── styles.scss                 # custom theme (palette, fonts, components)
 ├── index.qmd                   # home (about "jolla" template)
 ├── about.qmd                   # personal background and artwork
-├── cv.qmd  + cv_unaPagina.pdf  # CV page and downloadable PDF
+├── cv.qmd  + CV_Iaccarino_*.pdf  # CV page; PDFs compiled from the LaTeX source (industry and research versions)
 ├── competitions.qmd  certifications.qmd
 ├── academic/                   # one folder per institution, one .qmd per course
 ├── projects.qmd                # grid listing of projects/

@@ -2,7 +2,8 @@ project:
   type: website
   output-dir: _site        # build output: not versioned, published by GitHub Actions
   resources:
-    - cv_unaPagina.pdf
+    - CV_Iaccarino_industry.pdf
+    - CV_Iaccarino_research.pdf
 
 website:
   title: "E. Iaccarino"

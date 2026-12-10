@@ -13,6 +13,7 @@ the problem, what we built and how it ended.
 |------|-------------|--------|
 | 2025 | Stats Under the Stars 8, international hackathon | **1st place & best project overall** |
 | 2025 | Target Reply Data Science Training Camp, Sapienza | **3rd place** |
+| 2025 | ELIS Junior Consulting final project for RDS (national radio) | **1st place** |
 | 2023 | Poster Statistico, University of Naples Federico II | **Prize for methodological rigour** |
 | 2023 | Internal hackathon, Universidad de Deusto | **3rd place** |
 
