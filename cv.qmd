@@ -1,16 +1,18 @@
 ---
 title: "curriculum vitae"
-subtitle: "data engineer · PySpark, Delta Lake, Microsoft Fabric · machine learning"
+subtitle: "M.Sc. student in data science · machine learning, reinforcement learning, computer vision"
 title-block-banner: true
 toc: false
 ---
 
-[{{< fa file-pdf title="A PDF file" >}} Download CV (PDF)](CV_Iaccarino_industry.pdf){.btn target="_blank"}
-[Research version (PDF)](CV_Iaccarino_research.pdf){.btn target="_blank"}
+[{{< fa file-pdf title="A PDF file" >}} Download CV (PDF)](CV_Iaccarino_research.pdf){.btn target="_blank"}
+[Industry version (PDF)](CV_Iaccarino_industry.pdf){.btn target="_blank"}
 
-Data engineer with a statistics and data science background. I spent a year building and running a
-**Microsoft Fabric lakehouse** for a telecommunications client: config-driven **PySpark** frameworks,
-**SCD2 historization** and **Delta Lake** tuning. I am now in Paris for an M.Sc. exchange in computer vision.
+Data science student with a statistics background and a year of industrial experience building production data
+pipelines. My course and thesis work centres on **reinforcement learning**, **deep learning for imaging** and
+**statistical learning with uncertainty quantification**; I am now on an Erasmus exchange in biometrics and
+computer vision at UPEC. I am looking for a **PhD, research engineer or research assistant** position in Paris,
+where I can bring rigorous experimental work together with solid engineering.
 
 ## {{< fa briefcase title="A briefcase" >}} Experience
 
@@ -18,42 +20,80 @@ Data engineer with a statistics and data science background. I spent a year buil
 
 *Rome · Oct 2025 – Sep 2026 · telecommunications data platform* · [full write-up](experience.qmd)
 
-- **Ingestion framework:** owned the ingestion layer of a Microsoft Fabric lakehouse, evolving it from per-table
-  scripts into a configuration-table-driven PySpark framework with filesystem-as-state, packaged as a Python wheel
-  and deployed through Fabric Environments.
-- **Extensible design:** variability handled through registries (date resolvers, write modes, loading strategies)
-  instead of branching code; idempotent runs and selective quarantine of invalid files.
-- **SCD2 historization:** co-developed hash-based SCD2 logic (MERGE, Change Data Feed), later consolidated into a
-  declarative table-to-table engine (JSON config, topological execution) that I extended.
-- **Performance and operations:** Delta Lake tuning (liquid clustering, OPTIMIZE with V-Order, VACUUM retention),
-  parallel processing, structured logging with alerting, Azure Key Vault, CI/CD releases.
-- **Data products:** Bronze/Silver/Gold layers consumed in Power BI; ported a Power BI dashboard to a governed
-  pipeline by reverse-engineering its DAX model and verifying column-level parity.
-- **Team and client:** requirement and review sessions with the client; technical documentation (knowledge base,
-  ADRs, runbooks, architecture diagrams).
+- Built and owned the ingestion layer of a **Microsoft Fabric** lakehouse: a configuration-driven **PySpark**
+  framework packaged as a Python wheel, extensible through registries, with idempotent runs and quarantine of
+  invalid data.
+- Co-developed **SCD2 historization** on Delta Lake (MERGE, Change Data Feed) and tuned performance with liquid
+  clustering, OPTIMIZE and VACUUM.
+- Ran requirement and review sessions with the client; wrote the technical documentation (ADRs, runbooks,
+  architecture diagrams).
 
 ### Data Engineer Intern · Accenture
 
 *Naples · Apr 2024 – May 2024*
 
-- Built [SQLParserDataPipeline](projects/sql-parser-pipeline/index.qmd), a Python library that parses complex SQL
-  (CTEs, nested subqueries, placeholders) from JSON-defined pipelines, extracts table-level lineage and generates
-  data-flow diagrams across ETL stages.
+- Built [SQLParserDataPipeline](https://github.com/emanueleiacca/SQLParserDataPipeline){target="_blank"}, a Python
+  library that parses complex SQL (CTEs, nested subqueries, placeholders) from JSON-defined pipelines, extracts
+  table-level lineage and generates data-flow diagrams across ETL stages.
 - Supported the migration of a Teradata data warehouse to Google BigQuery.
 
 ### Statistics Tutor · Sapienza University of Rome
 
 *Rome · Mar 2024 – Mar 2025 · merit-based collaboration grant*
 
-- Weekly statistics tutoring and exam preparation for students across faculties; orientation desk at open days.
+- Weekly statistics tutoring and exam preparation for students across faculties; orientation desk at open days
+  and academic fairs.
 
-### eCommerce and production · Fratelli Iaccarino SNC
+## {{< fa graduation-cap title="A graduation cap" >}} Education
 
-*Meta di Sorrento · Sep 2017 – present · family ceramics business*
+### Université Paris-Est Créteil (UPEC)
 
-- Moved sales online (listings, customer care, logistics); led the expansion into 3D printing, including a
-  [Blender MCP pipeline](https://github.com/emanueleiacca/blender-mcp){target="_blank"} that turns natural-language
-  prompts into Blender operations for print-ready models.
+*Créteil, France · 2026 – 2027 · Erasmus exchange, International Master in Biometrics and Intelligent Vision (I-BVI)*
+
+- Computer vision and machine learning, digital image processing, design and evaluation of biometric systems,
+  ethics and privacy (GDPR) in AI; project-based assessment on real-world problems.
+
+### Sapienza University of Rome
+
+*Rome · 2024 – 2027 (expected) · M.Sc. in Data Science (taught in English), weighted average 28.5/30* ·
+[courses](academic/sapienza/index.qmd)
+
+- Deep Learning, Statistical Learning, Statistical Methods for Data Science, Data Mining, Fundamentals of Data
+  Science, Signal Processing, Cloud Computing, Networking for Big Data, Data-Driven Economics.
+
+### Universidad de Deusto
+
+*Bilbao, Spain · 2023 · Erasmus exchange, Computer Engineering (courses in English)* ·
+[courses](academic/deusto/index.qmd)
+
+- Reinforcement Learning, Machine Learning, Big Data Analytics, Advanced Databases, Business Intelligence.
+
+### University of Naples Federico II
+
+*Naples · 2021 – 2024 · B.Sc. in Statistics for Business and Society, 107/110* ·
+[courses](academic/federico/index.qmd)
+
+- Probability, inference, multivariate statistics, statistical learning, econometrics, sport analytics.
+- Thesis: deep reinforcement learning for incomplete-information card games (see below).
+
+## {{< fa flask title="A flask" >}} Research and technical reports
+
+Course and thesis reports with DOI on ResearchGate; not peer reviewed. All of them are on the [research](research.qmd) page.
+
+- **[Deep Reinforcement Learning for Incomplete-Information Card Games (Blackjack and Poker)](research/drl-blackjack-poker/index.qmd)**
+  · B.Sc. thesis, Federico II, 2024. Compared DQN, CFR, Deep Monte Carlo and NFSP in RLCard under stochasticity
+  and hidden information. [doi:10.13140/RG.2.2.11939.46887](https://doi.org/10.13140/RG.2.2.11939.46887){target="_blank"}
+- **[Breast Cancer Classification with Deep Learning](research/breast-cancer-classification/index.qmd)** · Sapienza,
+  Fundamentals of Data Science. Mass classification on CBIS-DDSM: ROI extraction, intensity and gradient-magnitude
+  maps, custom augmentation (ROI overlay, blended cropping) and transfer learning on pretrained CNNs.
+  [doi:10.13140/RG.2.2.21738.43206](https://doi.org/10.13140/RG.2.2.21738.43206){target="_blank"}
+- **[Unity ML-Agents: Wall Jump and SoccerTwos with Reinforcement Learning](research/unity-ml-agents/index.qmd)** ·
+  Deusto, 2023. PPO, SAC, POCA and imitation learning; curriculum learning for WallJump, self-play for multi-agent
+  SoccerTwos.
+- **[Reinforcement Learning Algorithms in the Frozen Lake Environment](research/frozen-lake-rl/index.qmd)** · Deusto, 2023.
+  Monte Carlo, SARSA, Expected SARSA, Q-learning and Double Q-learning in deterministic and stochastic
+  settings, with Optuna hyperparameter search.
+  [doi:10.13140/RG.2.2.35989.09445](https://doi.org/10.13140/RG.2.2.35989.09445){target="_blank"}
 
 ## {{< fa diagram-project title="A project diagram" >}} Selected projects
 
@@ -68,19 +108,8 @@ Data engineer with a statistics and data science background. I spent a year buil
 - **[Bayesian Survival Analysis of Lung Cancer Patients](projects/bayesian-survival-analysis/index.qmd)** · Sapienza, 2025.
   Exponential and Weibull AFT models with censoring fitted by MCMC in JAGS; DIC model comparison, posterior
   predictive checks, parameter-recovery simulations, comparison with Cox and frequentist AFT models.
-- **[SQLParserDataPipeline](projects/sql-parser-pipeline/index.qmd)** · 2024. Table-level lineage from complex SQL
-  (see Accenture).
 
-All projects: [portfolio](projects.qmd) · research write-ups: [research](research.qmd)
-
-## {{< fa graduation-cap title="A graduation cap" >}} Education
-
-| Period | Degree | Where |
-|--------|--------|-------|
-| 2026 – 2027 | **Erasmus exchange**, International Master in Biometrics and Intelligent Vision (I-BVI) | Université Paris-Est Créteil, France |
-| 2024 – 2027 (expected) | **M.Sc. in Data Science**, weighted average 28.5/30 · [courses](academic/sapienza/index.qmd) | Sapienza University of Rome |
-| 2023 | **Erasmus exchange**, Computer Engineering · [courses](academic/deusto/index.qmd) | Universidad de Deusto, Bilbao |
-| 2021 – 2024 | **B.Sc. in Statistics for Business and Society**, 107/110 · [courses](academic/federico/index.qmd) | University of Naples Federico II |
+All projects are on the [projects](projects.qmd) page.
 
 ## {{< fa trophy title="A trophy" >}} Awards and competitions
 
@@ -92,7 +121,7 @@ All projects: [portfolio](projects.qmd) · research write-ups: [research](resear
 - **1st place**, ELIS Junior Consulting final project for RDS (national radio), 2025: audio signal processing and ML
   for listener segmentation.
 - **3rd place**, internal hackathon, Universidad de Deusto (2023): PPO agent for Snake with curriculum learning.
-- **Prize for methodological rigour**, Poster Statistico, Federico II (2023).
+- **Prize for methodological rigour**, Poster Statistico, Federico II (2023): air pollution in Italy, ISTAT data.
 - **Kaggle Playground**: top 15% in S3E23 (242/1,704) and S5E9 (365/2,583).
 
 Details on the [competitions](competitions.qmd) page.
@@ -101,9 +130,10 @@ Details on the [competitions](competitions.qmd) page.
 
 | | |
 |---|---|
-| **Data engineering** | PySpark, Spark SQL, Delta Lake (MERGE, SCD2, CDF, liquid clustering, OPTIMIZE, VACUUM), medallion architecture, data quality |
-| **Cloud** | Microsoft Fabric (Lakehouse, OneLake, Pipelines, Environments, Direct Lake), Azure Key Vault, Google BigQuery, Apache Airflow |
-| **ML and AI** | PyTorch, scikit-learn, XGBoost, LightGBM, Optuna, SHAP; reinforcement learning, diffusion models, Bayesian modelling; LLM tooling (MCP, RAG) |
-| **Programming** | Python (wheel packaging, pytest), SQL / T-SQL, R; Git, Docker, CI/CD; Power BI, DAX |
+| **Machine learning** | Deep learning (CNNs, transfer learning, VAEs, diffusion models, representation learning); reinforcement learning (DQN, PPO, SAC, actor–critic, offline and online RL, curriculum learning); gradient boosting, cost-sensitive learning, graph features |
+| **Statistics** | Bayesian inference (MCMC, JAGS), survival analysis, causal inference (DiD, IV, event studies), conformal prediction, multivariate analysis, signal processing |
+| **Tools** | PyTorch, scikit-learn, XGBoost, LightGBM, Stable Baselines3, Optuna, SHAP |
+| **Programming** | Python, R, SQL; Git, Docker, pytest, CI/CD |
+| **Data engineering** | PySpark, Spark SQL, Delta Lake, Microsoft Fabric, Google BigQuery, Apache Airflow |
 | **Languages** | Italian (native), English (C1), Spanish (B1), French (A2, in progress) |
 | **Certifications** | freeCodeCamp (Machine Learning, Data Analysis, Scientific Computing with Python); SAS Programming 1–2 and Statistics 1; Python for Data Science (Federico II) · [all certifications](certifications.qmd) |
